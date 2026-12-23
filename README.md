@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Anime-inspired Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2e2b5f,100:70a5fd&height=200&section=header&text=Ali%20Shoaib&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=BTech%20CSE%20Student%20%7C%20MERN%20Learner%20%7C%20C%2B%2B%20DSA%20Training%20Arc&descAlignY=60&descSize=16" width="100%" alt="Shoaib Ali Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2e2b5f,100:70a5fd&height=200&section=header&text=Shoaib%20Ali&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=BTech%20CSE%20Student%20%7C%20MERN%20Learner%20%7C%20C%2B%2B%20DSA%20Training%20Arc&descAlignY=60&descSize=16" width="100%" alt="Shoaib Ali Banner" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-alishoaib8320--glitch-181717?style=for-the-badge&logo=github)](https://github.com/alishoaib8320-glitch)
 [![Typing Speed](https://img.shields.io/badge/Typing%20Speed-60%2B%20WPM-70a5fd?style=for-the-badge&logo=keychron&logoColor=white)](#)
@@ -133,7 +133,7 @@ To keep things transparent and accurate, my skills are divided by my current com
 
 ### 📊 GitHub Telemetry
 
-![Ali Shoaib's GitHub Stats](https://github-readme-stats.vercel.app/api?username=alishoaib8320-glitch&show_icons=true&theme=tokyonight&hide_border=true)
+![Shoaib Ali's GitHub Stats](https://github-readme-stats.vercel.app/api?username=alishoaib8320-glitch&show_icons=true&theme=tokyonight&hide_border=true)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2e2b5f,100:70a5fd&height=100&section=footer" width="100%" alt="Footer Banner" />
 
