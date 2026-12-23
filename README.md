@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Anime-inspired Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2e2b5f,100:70a5fd&height=200&section=header&text=Ali%20Shoaib&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=BTech%20CSE%20Student%20%7C%20MERN%20Learner%20%7C%20C%2B%2B%20DSA%20Training%20Arc&descAlignY=60&descSize=16" width="100%" alt="Ali Shoaib Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2e2b5f,100:70a5fd&height=200&section=header&text=Ali%20Shoaib&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=BTech%20CSE%20Student%20%7C%20MERN%20Learner%20%7C%20C%2B%2B%20DSA%20Training%20Arc&descAlignY=60&descSize=16" width="100%" alt="Shoaib Ali Banner" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-alishoaib8320--glitch-181717?style=for-the-badge&logo=github)](https://github.com/alishoaib8320-glitch)
 [![Typing Speed](https://img.shields.io/badge/Typing%20Speed-60%2B%20WPM-70a5fd?style=for-the-badge&logo=keychron&logoColor=white)](#)
@@ -16,7 +16,7 @@
 ## ⚡ Character Profile // About Me
 
 ```yaml
-Name:        Ali Shoaib
+Name:        Shoaib Ali
 Class:       BTech Computer Science & Engineering (CSE)
 Level:       2nd Year (2-2 Semester)
 Main Quest:  Building strong CS fundamentals & real-world full-stack skills
